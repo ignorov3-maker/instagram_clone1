@@ -79,4 +79,4 @@ gem "acts_as_votable", "~> 0.14.0"
 
 gem "devise-i18n", "~> 1.16"
 
-gem "faker", "~> 3.6", :group => :development
+gem "faker", "~> 3.8", :group => :development
