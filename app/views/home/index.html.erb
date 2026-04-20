@@ -1,0 +1,10 @@
+<div class="container mt-5 text-center">
+  <h1>Добро пожаловать в Instagram Clone!</h1>
+  
+  <% if user_signed_in? %>
+    <%= link_to "Перейти к постам", posts_path, class: "btn btn-primary mt-3" %>
+  <% else %>
+    <%= link_to "Войти", new_user_session_path, class: "btn btn-primary mt-3" %>
+    <%= link_to "Регистрация", new_user_registration_path, class: "btn btn-secondary mt-3" %>
+  <% end %>
+</div>
