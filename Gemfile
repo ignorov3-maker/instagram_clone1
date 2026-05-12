@@ -71,7 +71,7 @@ gem "simple_form", "~> 5.4"
 
 gem "pagy", "~> 43.4"
 
-gem "friendly_id", "~> 5.6"
+gem "friendly_id", "~> 5.7"
 
 gem "active_storage_validations", "~> 3.0"
 
